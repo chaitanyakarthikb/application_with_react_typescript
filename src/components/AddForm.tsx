@@ -10,7 +10,7 @@ const AddForm = () => {
     setTodo('');
   }
   return (
-    <form onSubmit={(e)=>handleSubmit(e)}>
+    <form className='addForm' onSubmit={(e)=>handleSubmit(e)}>
       <input type="text" value={todo} onChange={(e)=>setTodo(e.target.value)} placeholder='Write your todo' />
       <button>Add</button>
     </form>
