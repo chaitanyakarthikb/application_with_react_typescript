@@ -21,20 +21,20 @@ const Todos = () => {
     filteredTodos=todos;
   }
   return (
-    <ul>
-      {filteredTodos.length === 0 && <p>Nothing of that sort now currently!</p>}
+    <ul className='todos--section'>
       {filteredTodos.map((todo: Todo) => {
         return (
           <>
-            <li>
-              {todo.todo}
+            <li className="list--component">
               <input
                 type="checkbox"
                 onChange={() => handleCheckBoxChange(todo.id)}
                 checked={todo.completed}
               />
+              <span className={todo.completed ? 'overwrite' : ''}>{todo.todo}</span>
+             
               {todo.completed && (
-                <button onClick={() => handleDeleteClick(todo.id)}>
+                <button className='todo--button' onClick={() => handleDeleteClick(todo.id)}>
                   Delete
                 </button>
               )}

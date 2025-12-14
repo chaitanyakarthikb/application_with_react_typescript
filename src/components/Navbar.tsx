@@ -1,12 +1,12 @@
-import React from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 
 const Navbar = () => {
+    const currentLocation = useLocation();
   return (
-    <nav>
-        <Link to={"/"}>All</Link>
-        <Link to={"/completed"}>Completed</Link>
-        <Link to={"/pending"}>Pending</Link>
+    <nav className='navbar'>
+        <Link className={currentLocation.pathname === '/' ? 'highlight' : undefined} to={"/"}>All</Link>
+        <Link className={currentLocation.pathname === '/completed' ? 'highlight' : undefined} to={"/completed"}>Completed</Link>
+        <Link className={currentLocation.pathname === '/pending' ? 'highlight' : undefined} to={"/pending"}>Pending</Link>
     </nav>
   )
 }

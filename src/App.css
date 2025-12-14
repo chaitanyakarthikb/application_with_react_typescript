@@ -1,42 +1,86 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+.app{
+  background-color: lightcoral;
+  margin-left: auto;
+  margin-right: auto;
+  width: 60vw;
+  height: 30vh;
   text-align: center;
+  padding: 2rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+body{
+  height: 100vh;
+  background-color: lightcyan;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+/* =====================================================NAVBAR=========================== */
+.navbar{
+  /* background-color: aqua; */
+  width: 40%;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 5px;
+  border-bottom: solid 1.5px black;
+  padding-right: 1rem;
+  padding-left: 1rem;
+  /* padding-top: ; */
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+
+/* ===================================================FORM================================== */
+
+
+.addForm input{
+  width: 40%;
+  margin-top: 0.5rem;
 }
 
-.card {
-  padding: 2em;
+
+
+/* ==================================================LIst component========================= */
+.list--component{
+  list-style: none;
+  background-color: lightcyan;
+  width: 60%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
 }
 
-.read-the-docs {
-  color: #888;
+.overwrite{
+  text-decoration: line-through;
+}
+
+.highlight{
+  background-color: lightcyan;
+  padding: 0 1rem;
+}
+
+/* =============================================TODOS--SECTION================================ */
+.todos--section{
+  background-color: lightcoral;
+  min-height: 20vh;
+  overflow-y: scroll;
+}
+
+/* ============================================TODO-BUTTON==================================== */
+.todo--button{
+  background-color: lightcoral;
+  color: white;
+  border: none;
+  margin-right: 3px;
+  cursor: pointer;
 }
